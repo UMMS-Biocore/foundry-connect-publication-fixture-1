@@ -1,0 +1,18 @@
+schema_version: "1"
+process:
+  id: 3049
+  revision_uuid: 4eba1833d10d4f6d9245293125b306f8
+  contract_content_hash: sha256:5f9457b9ba36cc5d4b12606e8206c2763d8aa013e77379ab4e6f8407169b0463
+  materialization_hash: 054f732485d6a0886980ccecae46026f091248ff6f9e4c271973038dfc57c810
+run:
+  run_log_id: 34181
+  run_uuid: 5fd12723521a4b829a8f6d6b881f6cb7
+  container_digest: sha256:b000e69a50ff940390233025e7a337fb8469b509e2334fa4d018ac30f3e18cdb
+  image_platform: null
+outputs:
+  - port: outputFileTxt
+    path: outputFileTxt/ok.txt
+    bytes: 3
+    sha256: dc51b8c96c2d745df3bd5590d990230a482fd247123599548e0632fdbf97fc22
+captured_at: 2026-12-05T20:49:48.929Z
+generator_version: example-1.0.0

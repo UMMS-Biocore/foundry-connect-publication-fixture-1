@@ -3,9 +3,8 @@
 set -euo pipefail
 cd "$(dirname "$0")/.."
 
-# No container digest is reserved for this revision yet. Publication regenerates
-# this file with the reserved digest as the default.
-IMAGE="${VIA_PROCESS_IMAGE:?set VIA_PROCESS_IMAGE to the container image to run}"
+# Defaults to the digest reserved for this revision. Set VIA_PROCESS_IMAGE to override it.
+IMAGE="${VIA_PROCESS_IMAGE:-ubuntu@sha256:b000e69a50ff940390233025e7a337fb8469b509e2334fa4d018ac30f3e18cdb}"
 
 # Nextflow accepts -with-docker, -with-podman, -with-apptainer, -with-singularity.
 ENGINE="${VIA_CONTAINER_ENGINE:-docker}"
