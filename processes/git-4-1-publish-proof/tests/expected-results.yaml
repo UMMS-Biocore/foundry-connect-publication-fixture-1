@@ -1,0 +1,5 @@
+version: 1
+outputs:
+  - port: outputFileTxt
+    compare: exists
+    file: "ok.txt"

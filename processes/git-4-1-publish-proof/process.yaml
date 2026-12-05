@@ -1,0 +1,48 @@
+schema_version: 1.1.0
+process:
+  name: git_4_1_publish_proof
+  summary: Scratch process for the publication gate staging proof (git-4-1). Do not use.
+  script:
+    language: Shell
+    body: |-
+      """
+      echo ok > ok.txt
+      """
+  assets:
+    - path: tests/expected-results.yaml
+      executable: false
+      contents: |
+        version: 1
+        outputs:
+          - port: outputFileTxt
+            compare: exists
+            file: "ok.txt"
+inputs: []
+outputs:
+  - id: outputFileTxt
+    role: output
+    type: string
+    cardinality: single
+    required: true
+    artifact:
+      kind: file
+      file_type: txt
+orchestration:
+  nextflow:
+    backend_version: unspecified
+    directives: {}
+    ports:
+      outputFileTxt:
+        role: output
+        qualifier: file
+        channel_decl: '"ok.txt"'
+        operator: ''
+        closure: ''
+        reg_ex: ''
+x-via-fidelity:
+  source: legacy-lift
+  generator_version: contract-lift-1.1.0
+  level: strict
+  notes:
+    - 'nextflow backend_version unspecified: legacy processes carry no version'
+  ports: {}

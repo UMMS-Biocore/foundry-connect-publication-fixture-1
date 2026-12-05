@@ -1,0 +1,14 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "git_4_1_publish_proof outputs",
+  "type": "object",
+  "properties": {
+    "outputFileTxt": {
+      "type": "string"
+    }
+  },
+  "required": [
+    "outputFileTxt"
+  ],
+  "additionalProperties": false
+}
